@@ -55,7 +55,7 @@ All tools are read-only. They can't trade or change anything.
 | `get_stats` | The current rule cut one way: by chance, price, hour, weekday, side, day by day |
 | `get_calibration` | How well Terry's stated chances matched what happened (Brier score, log loss) |
 | `get_best_times` | When the current rules have been worth following, by hour, weekday and conditions |
-| `get_follow_value` | What a fixed stake on every call would have made, after the fee |
+| `get_follow_value` | How calls taken at their entry price compare with their outcomes, after the standard taker fee, in cents per contract |
 | `get_streaks`, `get_daily`, `get_trend`, `get_flips`, `get_locks` | Runs, day-by-day lines, trend in blocks, changes of mind, late locks |
 | `get_rules` | How Terry decides, in plain words |
 | `get_kalshi_gap` | The same Bitcoin windows on Kalshi beside Polymarket |
