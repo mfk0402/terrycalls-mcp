@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "terry-calls": {
+      "url": "https://terrycalls.com/api/mcp"
+    }
+  }
+}
