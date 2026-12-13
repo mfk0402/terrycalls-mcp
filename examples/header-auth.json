@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "terry-calls": {
+      "url": "https://terrycalls.com/api/mcp",
+      "headers": {
+        "X-API-Key": "YOUR_TERRYCALLS_API_KEY"
+      }
+    }
+  }
+}
