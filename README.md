@@ -1,5 +1,7 @@
 # Terry Calls MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/terrycalls-com-developers-829dd5b6/badge.svg)](https://www.tensorblock.co/mcp/servers/terrycalls-com-developers-829dd5b6)
+
 Live calls, history and stats for the **Polymarket US Bitcoin Up or Down** markets (5-minute, 15-minute and 1-hour windows), as a remote
 [Model Context Protocol](https://modelcontextprotocol.io) server. Ask your assistant things like:
 
