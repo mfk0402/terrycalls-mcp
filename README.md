@@ -1,5 +1,7 @@
 # Terry Calls MCP server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/mfk0402-terrycalls-mcp-vq4zc6?v=2f093ffd272aa981ed23f783f4c3b235)](https://m8ven.ai/mcp/mfk0402-terrycalls-mcp-vq4zc6?s=readme)
+
 Live calls, history and stats for the **Polymarket US Bitcoin Up or Down** markets (5-minute, 15-minute and 1-hour windows), as a remote
 [Model Context Protocol](https://modelcontextprotocol.io) server. Ask your assistant things like:
 
