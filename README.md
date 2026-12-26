@@ -2,10 +2,14 @@
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/mfk0402-terrycalls-mcp-vq4zc6?v=2f093ffd272aa981ed23f783f4c3b235)](https://m8ven.ai/mcp/mfk0402-terrycalls-mcp-vq4zc6?s=readme)
 
-Live calls, history and stats for the **Polymarket US Bitcoin Up or Down** markets (5-minute, 15-minute and 1-hour windows), as a remote
-[Model Context Protocol](https://modelcontextprotocol.io) server. Ask your assistant things like:
+Live and settled **Up or Down markets on Polymarket US**, as a remote [Model Context Protocol](https://modelcontextprotocol.io) server:
+Bitcoin with Terry's live calls and their record, plus Ethereum, Solana, XRP, Dogecoin, BNB, Hyperliquid, Zcash, gold, silver, crude oil and
+natural gas. Terry calls Bitcoin only; on the other markets the server gives a signal from a price rule on trial, which is not one of Terry's calls.
+Ask your assistant things like:
 
 - "What's Terry calling on the 15-minute right now?"
+- "Show me every market open now, with the price to beat and the time left."
+- "How did the last 20 Ethereum 15-minute windows settle?"
 - "How did his 5-minute calls do yesterday?"
 - "What did he call at 2 pm, and how did it settle?"
 - "When has Terry been worth following, by hour of day?"
@@ -49,6 +53,8 @@ All tools are read-only. They can't trade or change anything.
 | Tool | What it answers |
 |---|---|
 | `get_live_calls` | The markets open now: Terry's call, how sure he is, the price, the price to beat, time left |
+| `get_markets` | All 12 markets open now: the price to beat, the live price, the time left, both sides' prices |
+| `get_market_windows` | Settled windows of any market other than Bitcoin, with the official result |
 | `get_call_history` | Past windows with the call, the late lock and the official result (filter by side, chance, hours) |
 | `get_window` | One window in detail, by market name or by time |
 | `get_track_record` | How often each rule was right over N days, each rule on its own |

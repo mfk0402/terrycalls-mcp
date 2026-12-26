@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.terrycalls/terry-calls",
   "title": "Terry Calls",
-  "description": "Terry's live calls, history and stats for Polymarket US Bitcoin Up/Down markets (5m, 15m, 1h).",
-  "version": "1.3.0",
+  "description": "Live Up/Down calls and stats: Terry's Bitcoin calls, plus coins, gold, silver, oil and gas.",
+  "version": "1.7.0",
   "websiteUrl": "https://terrycalls.com/developers",
   "remotes": [
     {
